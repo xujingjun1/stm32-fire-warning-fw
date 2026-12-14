@@ -28,3 +28,7 @@ stdin_parse.exe
 # IDE
 .vscode/
 .idea/
+
+*.pdb
+*.obj
+*.exe
