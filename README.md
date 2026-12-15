@@ -6,6 +6,10 @@
 
 **状态：开发中** ｜ MCU：STM32F103C8T6 ｜ 规划 RTOS：FreeRTOS ｜ 协议层：✅ 已完成并通过单元测试
 
+![系统架构图：K210 视觉推理经 UART 帧协议送入 STM32，多路传感器融合打分后分级报警](docs/images/architecture.svg)
+
+> 图中 FreeRTOS 移植与 ESP8266 上云为规划项，当前协议层已完成并通过单元测试。
+
 | 模块 | 状态 |
 |---|---|
 | UART 变长帧协议解析（`protocol/`） | ✅ 已完成，PC 单元测试 16 个断言全部通过 |

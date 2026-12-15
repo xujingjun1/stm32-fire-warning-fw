@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1150" viewBox="0 0 1800 1150" font-family="-apple-system,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<rect width="1800" height="1150" fill="#ffffff"/>
+<text x="900" y="80" font-size="52" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="900" dy="0">STM32 + K210 多模态火灾预警系统</tspan></text>
+<text x="900" y="140" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="900" dy="0">两级异构：K210 做视觉推理 · STM32 做实时采集与融合决策</tspan></text>
+<rect x="70" y="230" width="450" height="265" rx="18" fill="#f3e8ff" stroke="#8250df" stroke-width="2"/>
+<text x="295" y="305" font-size="42" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="295" dy="0">K210（KPU）</tspan></text>
+<text x="295" y="375" font-size="32" fill="#57606a" text-anchor="middle"><tspan x="295" dy="0">YOLO → nncase → KPU</tspan><tspan x="295" dy="48">视觉火焰 / 烟雾检测</tspan></text>
+<rect x="760" y="230" width="480" height="265" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="1000" y="305" font-size="42" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1000" dy="0">STM32F103C8T6</tspan></text>
+<text x="1000" y="370" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="1000" dy="0">72 MHz · 20 KB RAM</tspan><tspan x="1000" dy="44">融合决策 + 联动控制</tspan><tspan x="1000" dy="44">（FreeRTOS 移植规划中）</tspan></text>
+<rect x="1400" y="230" width="330" height="265" rx="18" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="1565" y="305" font-size="38" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1565" dy="0">ESP8266</tspan></text>
+<text x="1565" y="370" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="1565" dy="0">MQTT 上云</tspan><tspan x="1565" dy="44">→ 云平台</tspan><tspan x="1565" dy="44">（计划中）</tspan></text>
+<defs><marker id="ah71459" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#0969da"/></marker></defs>
+<line x1="530" y1="350" x2="750" y2="350" stroke="#0969da" stroke-width="4" marker-end="url(#ah71459)"/>
+<text x="640" y="305" font-size="28" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="640" dy="0">UART 115200</tspan></text>
+<text x="640" y="400" font-size="25" fill="#57606a" text-anchor="middle"><tspan x="640" dy="0">AA55 | N | cls | conf</tspan><tspan x="640" dy="36">| chk | 55AA</tspan></text>
+<defs><marker id="ah91673" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#57606a"/></marker></defs>
+<line x1="1250" y1="365" x2="1390" y2="365" stroke="#57606a" stroke-width="4" marker-end="url(#ah91673)"/>
+<text x="70" y="575" font-size="30" fill="#1a7f37" text-anchor="start" font-weight="bold"><tspan x="70" dy="0">多路传感器采集</tspan></text>
+<rect x="70" y="610" width="390" height="160" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="265" y="678" font-size="38" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="265" dy="0">SHT30</tspan></text>
+<text x="265" y="730" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="265" dy="0">I2C · 温湿度</tspan></text>
+<defs><marker id="ah76275" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="265" y1="600" x2="820" y2="505" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah76275)"/>
+<rect x="500" y="610" width="390" height="160" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="695" y="678" font-size="38" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="695" dy="0">MQ-2</tspan></text>
+<text x="695" y="730" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="695" dy="0">ADC · 烟雾</tspan></text>
+<defs><marker id="ah73965" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="695" y1="600" x2="820" y2="505" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah73965)"/>
+<rect x="930" y="610" width="390" height="160" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="1125" y="678" font-size="38" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1125" dy="0">MQ-7</tspan></text>
+<text x="1125" y="730" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="1125" dy="0">ADC · 一氧化碳</tspan></text>
+<defs><marker id="ah86094" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="1125" y1="600" x2="1125" y2="505" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah86094)"/>
+<rect x="1360" y="610" width="390" height="160" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="1555" y="678" font-size="38" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1555" dy="0">火焰红外</tspan></text>
+<text x="1555" y="730" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="1555" dy="0">ADC/GPIO · 明火</tspan></text>
+<defs><marker id="ah33879" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="1555" y1="600" x2="1180" y2="505" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah33879)"/>
+<rect x="70" y="850" width="830" height="220" rx="18" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+<text x="110" y="910" font-size="33" fill="#1f2328" text-anchor="start" font-weight="bold"><tspan x="110" dy="0">多模态融合打分（任一单路满分 &lt; 报警阈值）</tspan></text>
+<text x="110" y="975" font-size="30" fill="#57606a" text-anchor="start"><tspan x="110" dy="0">视觉火焰 +40 · 视觉烟雾 +25 · 明火红外 +25</tspan><tspan x="110" dy="46">CO +20 · 温升速率 +20 · 烟雾 +15</tspan></text>
+<rect x="950" y="850" width="780" height="220" rx="18" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="990" y="910" font-size="33" fill="#1f2328" text-anchor="start" font-weight="bold"><tspan x="990" dy="0">分级响应</tspan></text>
+<text x="990" y="975" font-size="29" fill="#57606a" text-anchor="start"><tspan x="990" dy="0">总分 ≥ 60 → 报警：蜂鸣器 + LED + 继电器 + 上云</tspan><tspan x="990" dy="46">总分 30–60 → 预警：OLED 显示 + 上云</tspan></text>
+<defs><marker id="ah91505" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#bc4c00"/></marker></defs>
+<line x1="905" y1="960" x2="945" y2="960" stroke="#bc4c00" stroke-width="4" marker-end="url(#ah91505)"/>
+</svg>
